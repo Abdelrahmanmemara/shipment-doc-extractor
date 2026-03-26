@@ -1,0 +1,13 @@
+[project]
+name = "document-extractor"
+version = "1.0.0"
+description = "Extract structured data from logistics documents using AI"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic",
+    "pydantic",
+    "fastapi",
+    "uvicorn",
+    "python-dotenv",
+    "python-multipart",
+]
